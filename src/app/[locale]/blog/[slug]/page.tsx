@@ -7,7 +7,7 @@ import { BrandPanel } from "@/components/brand-panel";
 import { BlogPostCard } from "@/components/blog-post-card";
 import { BlogSidebar } from "@/components/blog-sidebar";
 import { DemoBanner } from "@/components/demo-banner";
-import { ClockIcon, WhatsAppIcon } from "@/components/icons";
+import { ClockIcon, PhoneIcon, WhatsAppIcon } from "@/components/icons";
 import {
   BLOG_POSTS,
   POPULAR_SERVICE_SLUGS,
@@ -19,7 +19,7 @@ import { BLOG_CATEGORY_ICONS, BLOG_CATEGORY_VISUAL } from "@/lib/catalog/blog-vi
 import { getServiceBySlug } from "@/lib/catalog/services";
 import { formatReadingTime, getReadingTimeMinutes } from "@/lib/catalog/reading-time";
 import { buildAlternates, NOINDEX_FOLLOW } from "@/lib/seo/metadata";
-import { COMPANY_NAME, WHATSAPP_URL } from "@/lib/brand/links";
+import { COMPANY_NAME, PHONE_DISPLAY, PHONE_E164, WHATSAPP_URL } from "@/lib/brand/links";
 import { DEMO_VISUAL_ALT, DEMO_VISUAL_SRC } from "@/lib/media/demo-visuals";
 
 export function generateStaticParams() {
@@ -151,6 +151,25 @@ export default async function BlogArticlePage({
         <h1 className="mt-space-2 text-h1 font-bold text-(--color-text-primary)">
           {post.title[typedLocale]}
         </h1>
+        {/* Phone number + Call Now near the heading on every page — standing
+         *  requirement, previously missing on blog articles even though
+         *  city/community pages already had it (city-page-content.tsx). */}
+        <div className="mt-space-3 flex flex-wrap items-center gap-space-3">
+          <a
+            href={`tel:${PHONE_E164}`}
+            dir="ltr"
+            className="inline-flex items-center gap-space-1 text-h6 font-bold text-(--color-primary) transition-opacity hover:opacity-80"
+          >
+            <PhoneIcon className="h-5 w-5 shrink-0" />
+            {PHONE_DISPLAY}
+          </a>
+          <a
+            href={`tel:${PHONE_E164}`}
+            className="rounded-xl bg-(--color-primary) px-space-4 py-space-2 text-small font-semibold text-(--color-surface) transition-opacity hover:opacity-90"
+          >
+            {t.common.callNow}
+          </a>
+        </div>
         <div className="mt-space-3 flex items-center gap-space-3 text-small text-(--color-text-secondary)">
           <span>
             {t.blog.article.publishedLabel} {publishedDate}

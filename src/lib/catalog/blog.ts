@@ -3668,6 +3668,83 @@ export const BLOG_POSTS: BlogPost[] = [
     serviceSlugs: ["swimming-pool-maintenance", "villa-cleaning"],
     locationSlugs: [],
   },
+  {
+    slug: "post-summer-deep-cleaning-uae",
+    category: "cleaning-pest-control",
+    title: {
+      en: "Post-Summer Deep Cleaning in the UAE: Why the Transition Season Matters",
+      ar: "التنظيف العميق بعد الصيف في الإمارات: لماذا يهم موسم التحول؟",
+    },
+    excerpt: {
+      en: "UAE summers seal homes shut behind constant AC — and the cooler months that follow bring hosting, gatherings, and reopened balconies all at once. Here's why that transition is a real deep-cleaning trigger, not just a seasonal reminder.",
+      ar: "صيف الإمارات يُبقي المنازل مغلقة خلف تكييف يعمل باستمرار — والأشهر الأكثر اعتدالًا التي تليه تجلب الضيافة والتجمعات وإعادة فتح الشرفات دفعة واحدة. إليك لماذا يُعد هذا التحول محفزًا حقيقيًا للتنظيف العميق، لا مجرد تذكير موسمي.",
+    },
+    publishDate: "2026-08-11",
+    body: {
+      en: [
+        { type: "paragraph", text: "The UAE's punishing summer heat forces homes to seal up and run AC almost non-stop for months. As the weather turns and the social calendar fills with hosting, weddings, and family gatherings, many households find deep cleaning jumps to the top of the to-do list all at once. This guide looks at why the transition out of summer is a genuine trigger point for deep cleaning — not just a seasonal reminder — and what to prioritize when booking one." },
+        { type: "heading", id: "why-summer-leaves-behind-more-than-heat", text: "Why Summer Leaves Behind More Than Heat" },
+        { type: "paragraph", text: "Months of sealed windows and near-constant AC operation change what actually accumulates in a UAE home compared with cooler climates. Dust drawn in through AC intake grilles and any small gaps settles inside vents, on ceiling fans, and along window tracks faster than in a household running less climate control. Blowing sand during dust events adds a layer that a normal wipe-down doesn't fully clear, especially on outdoor-facing sills and balconies that have sat mostly closed for months." },
+        { type: "heading", id: "why-the-cooler-months-are-a-genuine-trigger", text: "Why the Cooler Months Are a Genuine Trigger — Not Just a Date on a Calendar" },
+        { type: "paragraph", text: "As temperatures ease, UAE households typically start using outdoor space again, host more visitors, and move through a run of occasions — family gatherings, Eid, National Day, weddings — that cluster in the cooler part of the year. That combination is what turns a change in weather into a real deep-cleaning trigger: the same weeks a home reopens its balcony and starts receiving guests are the weeks that reveal a summer's worth of AC dust and sealed-up buildup." },
+        { type: "heading", id: "what-to-prioritize-in-a-transition-season-deep-clean", text: "What to Prioritize in a Transition-Season Deep Clean" },
+        { type: "list", items: ["AC vents, grilles, and accessible filters — the areas that worked hardest and collected the most dust over summer.", "Window tracks, frames, and balcony doors that stayed mostly closed for months.", "Outdoor and semi-outdoor areas being used again — balconies, terraces, and entryways.", "Upholstery and soft furnishings in living areas, which trap airborne dust even with AC filtration running.", "Kitchen extraction and vent areas, especially before a run of hosting."] },
+        { type: "heading", id: "how-this-differs-from-a-routine-seasonal-clean", text: "How This Differs From a Routine Seasonal Clean" },
+        { type: "paragraph", text: "A fixed-interval deep clean (say, every few months) is scheduled by the calendar regardless of what's actually happening in the home. A transition-season clean is trigger-based — it responds to a real shift in how the home is used, from AC-sealed to open-and-hosting, rather than a fixed countdown. That's why the priority list above leans toward AC and outdoor-facing areas specifically, not a generic top-to-bottom pass." },
+        { type: "heading", id: "booking-before-a-run-of-hosting", text: "Booking Before a Run of Hosting" },
+        { type: "paragraph", text: "Because this period tends to cluster several hosting occasions close together, many households find it easier to book one thorough clean ahead of the season rather than a scramble before each individual event. AFAQ AL HAYAT's deep cleaning and general cleaning services cover this scope across apartments and villas — see Deep Cleaning in Dubai Marina for details specific to that community's short-term-rental-heavy towers, where turnover timing matters even more." },
+      ],
+      ar: [
+        { type: "paragraph", text: "حرارة الإمارات القاسية في الصيف تدفع المنازل لإغلاق نوافذها وتشغيل التكييف بشكل شبه مستمر لأشهر. ومع تغير الطقس وامتلاء التقويم الاجتماعي بالضيافة والأعراس والتجمعات العائلية، يجد كثير من الأسر أن التنظيف العميق يقفز فجأة إلى أعلى قائمة المهام. يوضح هذا الدليل لماذا يُعد الخروج من الصيف نقطة تحول حقيقية تستدعي التنظيف العميق — لا مجرد تذكير موسمي — وما الذي يجب إعطاؤه الأولوية عند حجزه." },
+        { type: "heading", id: "why-summer-leaves-behind-more-than-heat", text: "لماذا يترك الصيف أكثر من مجرد حرارة؟" },
+        { type: "paragraph", text: "أشهر من النوافذ المغلقة وتشغيل التكييف شبه المستمر تغيّر ما يتراكم فعليًا في منزل إماراتي مقارنة بمناخات أكثر اعتدالًا. الغبار الذي يدخل عبر فتحات سحب هواء التكييف وأي فجوات صغيرة يستقر داخل الفتحات، وعلى مراوح السقف، وعلى مسارات النوافذ بشكل أسرع مما يحدث في منزل يستخدم تكييفًا أقل. الرمال المتطايرة خلال العواصف الترابية تضيف طبقة لا يزيلها المسح العادي بالكامل، خصوصًا على حواف النوافذ والشرفات الخارجية التي بقيت مغلقة معظم الأشهر." },
+        { type: "heading", id: "why-the-cooler-months-are-a-genuine-trigger", text: "لماذا تُعد الأشهر الأكثر اعتدالًا محفزًا حقيقيًا لا مجرد تاريخ على التقويم؟" },
+        { type: "paragraph", text: "مع اعتدال درجات الحرارة، تبدأ الأسر في الإمارات عادةً باستخدام المساحات الخارجية من جديد، واستقبال ضيوف أكثر، ومرور بسلسلة من المناسبات — تجمعات عائلية، العيد، اليوم الوطني، أعراس — تتجمع في الجزء الأكثر اعتدالًا من العام. هذا المزيج هو ما يحوّل تغيّر الطقس إلى محفز حقيقي للتنظيف العميق: نفس الأسابيع التي يعيد فيها المنزل فتح شرفته ويبدأ باستقبال الضيوف هي الأسابيع التي تكشف تراكم غبار التكييف طوال الصيف." },
+        { type: "heading", id: "what-to-prioritize-in-a-transition-season-deep-clean", text: "ما الذي يجب إعطاؤه الأولوية في تنظيف عميق لموسم التحول؟" },
+        { type: "list", items: ["فتحات ومخارج التكييف والفلاتر القابلة للوصول — المناطق التي عملت بأقصى جهد وجمعت أكبر قدر من الغبار خلال الصيف.", "مسارات وإطارات النوافذ وأبواب الشرفات التي بقيت مغلقة معظم الأشهر.", "المناطق الخارجية وشبه الخارجية التي يُعاد استخدامها — الشرفات والتراسات والمداخل.", "المفروشات في مناطق المعيشة، التي تحبس الغبار المتطاير حتى مع عمل فلتر التكييف.", "مناطق شفط وتهوية المطبخ، خصوصًا قبل موجة من الضيافة."] },
+        { type: "heading", id: "how-this-differs-from-a-routine-seasonal-clean", text: "كيف يختلف هذا عن تنظيف موسمي روتيني؟" },
+        { type: "paragraph", text: "التنظيف العميق بفترة ثابتة (كل بضعة أشهر مثلًا) يُجدول حسب التقويم بغض النظر عمّا يحدث فعليًا في المنزل. أما تنظيف موسم التحول فهو مبني على محفز فعلي — يستجيب لتحول حقيقي في طريقة استخدام المنزل، من الإغلاق والتكييف إلى الانفتاح والضيافة، بدلًا من عدّ تنازلي ثابت. لهذا تميل قائمة الأولويات أعلاه تحديدًا نحو مناطق التكييف والمناطق الخارجية، لا مرورًا عامًا من الأعلى للأسفل." },
+        { type: "heading", id: "booking-before-a-run-of-hosting", text: "الحجز قبل موجة من الضيافة" },
+        { type: "paragraph", text: "بما أن هذه الفترة تجمع عادة عدة مناسبات ضيافة قريبة من بعضها، يجد كثير من الأسر أنه من الأسهل حجز تنظيف شامل واحد قبل بداية الموسم بدلًا من الاستعجال قبل كل مناسبة على حدة. تغطي خدمتا التنظيف العميق والتنظيف العام من آفاق الحياة هذا النطاق في الشقق والفلل — راجع تنظيف عميق في دبي مارينا للاطلاع على تفاصيل خاصة بأبراج تلك المنطقة كثيفة الإيجار قصير المدى، حيث يكون توقيت تجهيز الوحدة بين الضيوف أكثر أهمية." },
+      ],
+    },
+    image: {
+      src: "/brand/images/services/cleaning/deep-cleaning-service-card-afaq-v1.webp",
+      alt: { en: "AFAQ AL HAYAT cleaning team performing a deep clean of a UAE living room ahead of hosting season", ar: "فريق تنظيف من آفاق الحياة يقوم بتنظيف عميق لغرفة معيشة في الإمارات قبل موسم الضيافة" },
+    },
+    keywords: {
+      en: ["post summer deep cleaning UAE", "seasonal deep cleaning Dubai", "pre-Eid cleaning UAE", "AC dust deep clean"],
+      ar: ["تنظيف عميق بعد الصيف", "تنظيف موسمي دبي", "تنظيف قبل العيد الإمارات"],
+    },
+    faqs: [
+      {
+        id: "post-summer-deep-cleaning-uae-faq-1",
+        question: { en: "Is this different from a standard deep clean?", ar: "هل يختلف هذا عن التنظيف العميق العادي؟" },
+        answer: {
+          en: "Not in scope, but in timing and priority — the same deep-cleaning service is scheduled around the specific AC and outdoor-area buildup that a UAE summer leaves behind, rather than a fixed calendar interval.",
+          ar: "لا يختلف من حيث النطاق، بل من حيث التوقيت والأولوية — نفس خدمة التنظيف العميق تُجدول حول تراكم غبار التكييف والمناطق الخارجية الذي يخلّفه صيف الإمارات تحديدًا، بدلًا من فترة تقويمية ثابتة.",
+        },
+      },
+      {
+        id: "post-summer-deep-cleaning-uae-faq-2",
+        question: { en: "How far ahead should I book before a hosting occasion?", ar: "كم يجب أن أحجز مسبقًا قبل مناسبة استضافة؟" },
+        answer: {
+          en: "Booking a few days ahead of a planned event gives enough buffer for scheduling; exact lead time depends on current availability, which is confirmed when you book.",
+          ar: "الحجز قبل أيام من موعد المناسبة المخطط لها يمنح وقتًا كافيًا للجدولة؛ المدة الدقيقة تعتمد على التوافر الحالي، ويتم تأكيدها عند الحجز.",
+        },
+      },
+      {
+        id: "post-summer-deep-cleaning-uae-faq-3",
+        question: { en: "Does this apply to apartments as well as villas?", ar: "هل ينطبق هذا على الشقق كما ينطبق على الفلل؟" },
+        answer: {
+          en: "Yes — apartments see the same AC-related dust buildup, and towers in short-term-rental-heavy communities like Dubai Marina often schedule this kind of clean between guest turnovers too.",
+          ar: "نعم — تشهد الشقق نفس تراكم الغبار المرتبط بالتكييف، والأبراج في مناطق كثيفة الإيجار قصير المدى مثل دبي مارينا غالبًا ما تجدول هذا النوع من التنظيف بين تسليم الضيوف أيضًا.",
+        },
+      },
+    ],
+    serviceSlugs: ["deep-cleaning", "general-cleaning"],
+    locationSlugs: ["dubai"],
+  },
 ];
 
 export function getBlogPostBySlug(slug: string): BlogPost | undefined {

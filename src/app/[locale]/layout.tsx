@@ -203,6 +203,15 @@ export default async function RootLayout({
       lang={typedLocale}
       dir={localeDirection[typedLocale]}
       className={`${cairo.variable} ${inter.variable} h-full antialiased`}
+      // The `beforeInteractive` theme script above intentionally sets
+      // `data-theme` before React hydrates (to avoid a flash of the wrong
+      // theme) — that guarantees a client/server attribute mismatch on this
+      // element by design. This is the documented, standard way to tell
+      // React that specific, expected mismatch is safe to ignore, without
+      // suppressing real hydration warnings anywhere else in the tree
+      // (found live in the console during the 2026-08-11 health-check pass
+      // — every single page load was logging this as an unhandled error).
+      suppressHydrationWarning
     >
       <body className="flex min-h-full flex-col">
         <Script id="theme-init" strategy="beforeInteractive">

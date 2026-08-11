@@ -181,6 +181,66 @@ export const COMMUNITY_SERVICE_CONTENT: Record<string, CommunityContentBlock> = 
     ],
     status: "Content added 2026-08-07 (Phase 2 community SEO expansion, run 2) — no price, warranty, or response-time claim included.",
   },
+  "office-cleaning:downtown-dubai": {
+    title: {
+      en: "Office Cleaning in Downtown Dubai | AFAQ AL HAYAT",
+      ar: "تنظيف المكاتب في وسط مدينة دبي | آفاق الحياة",
+    },
+    h1: { en: "Office Cleaning in Downtown Dubai", ar: "تنظيف المكاتب في وسط مدينة دبي" },
+    metaDescription: {
+      en: "Professional office cleaning in Downtown Dubai from AFAQ AL HAYAT — cleaning scheduled around a working business district, not a generic routine.",
+      ar: "تنظيف مكاتب احترافي في وسط مدينة دبي من آفاق الحياة — تنظيف يُجدول حول منطقة أعمال نشطة، لا روتين عام.",
+    },
+    intro: {
+      en: "Downtown Dubai is the city's most central business and tourism district — premium high-rise towers packed with offices operating on tight schedules, alongside constant foot traffic from visitors and residents. AFAQ AL HAYAT provides office cleaning built around that pace, not a routine copied from a quieter district.",
+      ar: "يُعد وسط مدينة دبي أكثر أحياء المدينة مركزية من الناحية التجارية والسياحية — أبراج فاخرة مكتظة بمكاتب تعمل وفق جداول زمنية ضيقة، إلى جانب حركة مستمرة من الزوار والمقيمين. تقدم آفاق الحياة تنظيف مكاتب مصممًا لهذه الوتيرة، لا روتينًا منسوخًا من حي أهدأ.",
+    },
+    body: [
+      {
+        en: "Cleaning around a business district's working hours matters more here than in a residential-only area — scheduling is set to avoid disrupting a tenant's operating hours, whether that means early morning, evening, or weekend visits.",
+        ar: "التنظيف حول ساعات عمل حي تجاري له أهمية أكبر هنا من منطقة سكنية بحتة — تُحدد الجدولة لتفادي تعطيل ساعات عمل المستأجر، سواء كان ذلك في الصباح الباكر أو المساء أو عطلة نهاية الأسبوع.",
+      },
+      {
+        en: "High foot traffic from tourism and visitors around Downtown's public areas means entrances, reception areas, and shared lobbies tend to need more frequent attention than a standalone office elsewhere in the city.",
+        ar: "حركة المرور العالية من السياحة والزوار حول المناطق العامة في وسط المدينة تعني أن المداخل ومناطق الاستقبال والردهات المشتركة تحتاج عادة اهتمامًا أكثر تكرارًا من مكتب مستقل في مكان آخر بالمدينة.",
+      },
+      {
+        en: "Premium high-rise towers place offices at height, which is factored into scheduling and access — coordinating with building management is often part of arranging a visit.",
+        ar: "الأبراج الفاخرة تضع المكاتب على ارتفاعات عالية، وهو ما يُؤخذ في الاعتبار عند الجدولة والوصول — التنسيق مع إدارة المبنى غالبًا ما يكون جزءًا من ترتيب الزيارة.",
+      },
+    ],
+    status: "Content added 2026-08-11 (Phase 2 community SEO expansion, run 3) — no price, warranty, or response-time claim included.",
+  },
+  "general-cleaning:aljada": {
+    title: {
+      en: "General Cleaning in Aljada | AFAQ AL HAYAT",
+      ar: "تنظيف منزلي عام في الجادة | آفاق الحياة",
+    },
+    h1: { en: "General Cleaning in Aljada", ar: "تنظيف منزلي عام في الجادة" },
+    metaDescription: {
+      en: "Professional general cleaning in Aljada from AFAQ AL HAYAT — recurring cleaning suited to one of Sharjah's newest communities, mixing apartments and townhouses.",
+      ar: "تنظيف منزلي عام احترافي في الجادة من آفاق الحياة — تنظيف دوري يناسب أحد أحدث مجتمعات الشارقة، الذي يجمع بين الشقق والتاون هاوس.",
+    },
+    intro: {
+      en: "Aljada is one of Sharjah's newest master communities, mixing apartments and townhouses across a still-growing development. AFAQ AL HAYAT provides general cleaning matched to that mix — an apartment and a multi-floor townhouse call for a different routine, even within the same community.",
+      ar: "الجادة أحد أحدث المجتمعات المخططة في الشارقة، ويجمع بين الشقق والتاون هاوس ضمن تطوير لا يزال في نمو مستمر. تقدم آفاق الحياة تنظيفًا منزليًا عامًا يراعي هذا التنوع — فالشقة والتاون هاوس متعدد الطوابق يحتاجان روتينًا مختلفًا، حتى داخل المجتمع نفسه.",
+    },
+    body: [
+      {
+        en: "Newer buildings and recently handed-over units can still carry fine construction dust in their early months, which shows up first on floors, sills, and air-conditioning vents — worth flagging when setting an initial cleaning schedule.",
+        ar: "المباني الأحدث والوحدات المسلّمة حديثًا قد تحمل غبار بناء دقيق في أشهرها الأولى، ويظهر ذلك أولًا على الأرضيات وحواف النوافذ وفتحات التكييف — عامل يستحق مراعاته عند تحديد جدول التنظيف الأولي.",
+      },
+      {
+        en: "A townhouse with multiple floors needs a team sized for the property, while a compact apartment in the same community needs a shorter, more focused visit — scheduling reflects that difference rather than one fixed routine for both.",
+        ar: "التاون هاوس متعدد الطوابق يحتاج فريقًا بحجم يناسب العقار، بينما تحتاج الشقة المدمجة في المجتمع نفسه زيارة أقصر وأكثر تركيزًا — تعكس الجدولة هذا الاختلاف بدلًا من روتين ثابت واحد لكليهما.",
+      },
+      {
+        en: "As the community continues to grow, one-time cleans following nearby construction work are a common request alongside regular recurring service.",
+        ar: "مع استمرار نمو المجتمع، يُعد التنظيف لمرة واحدة بعد أعمال إنشاء قريبة طلبًا شائعًا إلى جانب الخدمة الدورية المنتظمة.",
+      },
+    ],
+    status: "Content added 2026-08-11 (Phase 2 community SEO expansion, run 3) — no price, warranty, or response-time claim included.",
+  },
 };
 
 export function getCommunityServiceContent(
