@@ -19,7 +19,7 @@
     "seo:indexnow": "node scripts/submit-indexnow.mjs"
   },
   "dependencies": {
-    "@prisma/adapter-mariadb": "7.9.0",
+    "@prisma/adapter-mariadb": "7.9.1",
     "@prisma/client": "^7.9.0",
     "google-auth-library": "^11.0.0",
     "lucide-react": "^1.28.0",
